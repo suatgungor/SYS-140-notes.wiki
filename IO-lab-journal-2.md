@@ -1,0 +1,5 @@
+Each of these test help us understand the tools we used to check various I/O related information. 
+
+ioping is a tool to monitor I/O latency in real time. It shows disk latency in the same way as ping shows network latency. Latency is the time it takes for data to be transferred between its original source and its destination, typically measured in milliseconds. Latency is one of the factors that impacts I/O performance. This helps us track how fast our device is working and can help us troubleshoot anything that might slow down our device.
+
+The iostat command in Linux is used for monitoring system input/output statistics for devices and partitions. It monitors system input/output by observing the time the devices are active in relation to their average transfer rates. This helps the user to trouble shoot system performance by checking the partitions and how well the I/O transfer rates are in relation to how often they are active.
