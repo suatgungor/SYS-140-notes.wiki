@@ -1,0 +1,2 @@
+IPv4 is the old internet protocol it only had 4 billion ip addresses and the new one which is IPv6 has over 340 trillion ip address this makes it so every device can have its own ip adders and with the market growing in IoT devices each IoT device can have its own Ip address using IPv6.
+pining a device can help you trouble shoot a problem and can be helpful when your trying to figure out your connection speed to the server which would be in ms it also helps you to see if the device is reachable.
