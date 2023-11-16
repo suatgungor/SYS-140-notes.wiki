@@ -1,0 +1,3 @@
+In this lab we used the tool fsstat. This tool allows the user to view the details about a file system. It also shows how many times the file was opened or anything you might need when you are investigating a cyber incident. It is mainly used in digital forensics and incident response it allows for the responder to gain access to what happened in the file system which can be used to identify anything suspicious or that might be a security threat 
+
+I think this lab helped me understand how to access my file system and how it can help me understand and troubleshoot what is happening. I think this lab shows the steps a digital forensics expert might take in order to troubleshoot and understand what is happening to someone's computer.
